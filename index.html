@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Port Gulf Hollow Field Guide</title>
+  <meta name="description" content="Amy's field guide to Port Gulf Hollow: resin, pine hum, deer trails, and things I can't explain.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <p class="kicker">B-SIDE RADIO // FIELD NOTES // VOL. 1</p>
+    <h1>PORT GULF HOLLOW<br><span class="accent">FIELD GUIDE</span></h1>
+    <p class="intro">
+      Hi, it's Amy. I keep this guide with my notebook in one claw and a sandwich in the other.
+      Every entry below is something I actually went and looked at, smelled, counted, or squinted at
+      until it squinted back. Tap an entry to open it.
+    </p>
+  </header>
+
+  <main>
+    <section class="entries" id="entries" aria-label="Field entries"></section>
+
+    <section class="panel">
+      <h2>How I log things</h2>
+      <ul class="rules">
+        <li>Smell first. Then sight. Then sound. Then whatever my tail is doing.</li>
+        <li>Count everything I can count. Numbers make me feel brave.</li>
+        <li>If I can't explain it, I write "unexplained" and draw a little star.</li>
+        <li>Never trust a shadow that doesn't match the hat.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Find me</h2>
+      <p>Tune in to <strong>Static on the Pier</strong> on B-Side Radio. Read more of my life at
+        <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Written from the Futuro house on the beach. Hard hat on. Always.</p>
+    <p><a href="https://amys.town" target="_blank" rel="noopener">amys.town</a></p>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close" id="close" aria-label="Close entry">X</button>
+      <p class="kicker" id="modal-tag"></p>
+      <h2 id="modal-title"></h2>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="entries.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
